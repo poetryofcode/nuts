@@ -45,6 +45,14 @@
   .nav-links a { color: var(--text); text-decoration: none; font-weight: 600; }
   .nav-links a:hover { color: var(--caramel-dark); }
 
+  /* Language toggle */
+  .lang-toggle {
+    font: inherit; font-weight: 700; font-size: .85rem; letter-spacing: .04em; cursor: pointer;
+    background: none; border: 2px solid var(--caramel); color: var(--caramel-dark);
+    border-radius: 999px; padding: 6px 12px; transition: background .15s, color .15s;
+  }
+  .lang-toggle:hover { background: var(--caramel); color: #fff; }
+
   /* Buttons */
   .btn {
     display: inline-flex; align-items: center; gap: 10px;
@@ -214,15 +222,16 @@
 
 <nav>
   <div class="wrap">
-    <a href="#" class="logo">Орешки <span>от Дарьи</span></a>
+    <a href="#" class="logo"><span data-en="Oreshki &lt;span&gt;by Darya&lt;/span&gt;">Орешки <span>от Дарьи</span></span></a>
     <div class="nav-links">
-      <a href="#about">Обо мне</a>
-      <a href="#new">Новинка</a>
-      <a href="#gallery">Фото</a>
-      <a href="#price">Цены</a>
-      <a href="#order">Заказ</a>
-      <a href="#address">Адрес</a>
-      <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Заказать</a>
+      <a href="#about"><span data-en="About">Обо мне</span></a>
+      <a href="#new"><span data-en="New">Новинка</span></a>
+      <a href="#gallery"><span data-en="Photos">Фото</span></a>
+      <a href="#price"><span data-en="Prices">Цены</span></a>
+      <a href="#order"><span data-en="Order">Заказ</span></a>
+      <a href="#address"><span data-en="Address">Адрес</span></a>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-en="Order">Заказать</span></a>
     </div>
   </div>
 </nav>
@@ -230,33 +239,33 @@
 <header class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow">Домашняя выпечка · Бруклин</span>
-      <h1>Те самые <em>орешки</em> со&nbsp;сгущёнкой</h1>
-      <p class="lead">Хрустящее песочное тесто и густая варёная сгущёнка внутри. Вкус из детства — по классическому рецепту, с любовью и без спешки.</p>
+      <span class="eyebrow"><span data-en="Homemade baking · Brooklyn">Домашняя выпечка · Бруклин</span></span>
+      <h1><span data-en="Classic &lt;em&gt;oreshki&lt;/em&gt; with&amp;nbsp;dulce&amp;nbsp;de&amp;nbsp;leche">Те самые <em>орешки</em> со&nbsp;сгущёнкой</span></h1>
+      <p class="lead"><span data-en="Crisp walnut-shaped shortbread cookies filled with thick dulce de leche (boiled condensed milk). A childhood favorite, made from a classic recipe — with love and no shortcuts.">Хрустящее песочное тесто и густая варёная сгущёнка внутри. Вкус из детства — по классическому рецепту, с любовью и без спешки.</span></p>
       <div class="hero-actions">
-        <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Заказать в Telegram</a>
-        <a class="btn btn-ghost" href="#price">Цены и доставка</a>
+        <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-en="Order on Telegram">Заказать в Telegram</span></a>
+        <a class="btn btn-ghost" href="#price"><span data-en="Prices &amp;amp; delivery">Цены и доставка</span></a>
       </div>
     </div>
     <div class="hero-img">
-      <img src="images/9.jpg" alt="Орешки в подарочных коробках с лентами">
-      <div class="price-badge"><strong>$25</strong><span>за упаковку</span></div>
+      <img src="images/9.jpg" alt="Орешки в подарочных коробках с лентами" data-en-alt="Oreshki in gift boxes with ribbons">
+      <div class="price-badge"><strong>$25</strong><span><span data-en="per box">за упаковку</span></span></div>
     </div>
   </div>
 </header>
 
 <section class="about" id="about">
   <div class="wrap">
-    <img src="images/6.jpg" alt="Орешки в коробке" loading="lazy">
+    <img src="images/6.jpg" alt="Орешки в коробке" data-en-alt="A box of oreshki" loading="lazy">
     <div>
-      <h2>Привет! Меня зовут Дарья</h2>
-      <p>Я делаю самые вкусные орешки со сгущёнкой. Каждую партию пеку вручную: замешиваю нежное песочное тесто, выпекаю половинки до золотистой корочки и щедро наполняю варёной сгущёнкой.</p>
-      <p>Это тот самый вкус, который многие помнят с детства, — к чаю, на праздник или в подарок близким.</p>
+      <h2><span data-en="Hi! I&#x27;m Darya">Привет! Меня зовут Дарья</span></h2>
+      <p><span data-en="I make the most delicious oreshki with dulce de leche. Every batch is baked by hand: I mix tender shortbread dough, bake the halves until golden and fill them generously with boiled condensed milk.">Я делаю самые вкусные орешки со сгущёнкой. Каждую партию пеку вручную: замешиваю нежное песочное тесто, выпекаю половинки до золотистой корочки и щедро наполняю варёной сгущёнкой.</span></p>
+      <p><span data-en="It&#x27;s the taste so many people remember from childhood — perfect with tea, for a celebration or as a gift for loved ones.">Это тот самый вкус, который многие помнят с детства, — к чаю, на праздник или в подарок близким.</span></p>
       <div class="features">
-        <div class="feature"><div class="ico">🥛</div><b>Настоящая сгущёнка</b>Густая, варёная, много начинки</div>
-        <div class="feature"><div class="ico">🤲</div><b>Ручная работа</b>Каждый орешек — вручную</div>
-        <div class="feature"><div class="ico">🔥</div><b>Всегда свежие</b>Пеку под ваш заказ</div>
-        <div class="feature"><div class="ico">🎁</div><b>Красивая упаковка</b>Отлично для подарка</div>
+        <div class="feature"><div class="ico">🥛</div><b><span data-en="Real dulce de leche">Настоящая сгущёнка</span></b><span data-en="Thick, rich, lots of filling">Густая, варёная, много начинки</span></div>
+        <div class="feature"><div class="ico">🤲</div><b><span data-en="Handmade">Ручная работа</span></b><span data-en="Every cookie made by hand">Каждый орешек — вручную</span></div>
+        <div class="feature"><div class="ico">🔥</div><b><span data-en="Always fresh">Всегда свежие</span></b><span data-en="Baked to order">Пеку под ваш заказ</span></div>
+        <div class="feature"><div class="ico">🎁</div><b><span data-en="Beautiful packaging">Красивая упаковка</span></b><span data-en="Perfect for gifting">Отлично для подарка</span></div>
       </div>
     </div>
   </div>
@@ -265,20 +274,20 @@
 <section class="new" id="new">
   <div class="wrap">
     <div class="new-text">
-      <span class="eyebrow new-tag">✨ Новинка</span>
-      <h2>Малиновые орешки</h2>
-      <p>Нежно-розовое песочное тесто, тонкие полоски белого шоколада и хрустящая сублимированная малина сверху. Красиво, ярко и очень вкусно — идеально в подарок.</p>
+      <span class="eyebrow new-tag"><span data-en="✨ New">✨ Новинка</span></span>
+      <h2><span data-en="Raspberry oreshki">Малиновые орешки</span></h2>
+      <p><span data-en="Soft pink shortbread, thin drizzles of white chocolate and crunchy freeze-dried raspberry on top. Pretty, bright and delicious — the perfect gift.">Нежно-розовое песочное тесто, тонкие полоски белого шоколада и хрустящая сублимированная малина сверху. Красиво, ярко и очень вкусно — идеально в подарок.</span></p>
       <ul>
-        <li>Розовое песочное тесто</li>
-        <li>Белый шоколад</li>
-        <li>Сублимированная малина</li>
+        <li><span data-en="Pink shortbread dough">Розовое песочное тесто</span></li>
+        <li><span data-en="White chocolate">Белый шоколад</span></li>
+        <li><span data-en="Freeze-dried raspberry">Сублимированная малина</span></li>
       </ul>
-      <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Заказать малиновые</a>
+      <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-en="Order raspberry">Заказать малиновые</span></a>
     </div>
     <div class="new-photos">
-      <img class="big" src="images/12.jpg" alt="Коробка малиновых орешков с белым шоколадом и тюльпанами" loading="lazy">
-      <img src="images/13.jpg" alt="Малиновые орешки в коробке, вид сверху" loading="lazy" style="object-position: center 75%">
-      <img src="images/14.jpg" alt="Малиновые орешки в открытой коробке" loading="lazy" style="object-position: center 75%">
+      <img class="big" src="images/12.jpg" alt="Коробка малиновых орешков с белым шоколадом и тюльпанами" data-en-alt="A box of raspberry oreshki with white chocolate and tulips" loading="lazy">
+      <img src="images/13.jpg" alt="Малиновые орешки в коробке, вид сверху" data-en-alt="Raspberry oreshki in a box, top view" loading="lazy" style="object-position: center 75%">
+      <img src="images/14.jpg" alt="Малиновые орешки в открытой коробке" data-en-alt="Raspberry oreshki in an open box" loading="lazy" style="object-position: center 75%">
     </div>
   </div>
 </section>
@@ -286,14 +295,14 @@
 <section id="gallery">
   <div class="wrap">
     <div class="section-head">
-      <h2>Золотистые, хрустящие, с начинкой</h2>
-      <p>Вот так выглядят мои орешки</p>
+      <h2><span data-en="Golden, crisp and filled">Золотистые, хрустящие, с начинкой</span></h2>
+      <p><span data-en="This is what my oreshki look like">Вот так выглядят мои орешки</span></p>
     </div>
     <div class="gallery-grid">
-      <img src="images/5.jpg" alt="Подарочная коробка орешков с бантом" loading="lazy">
-      <img src="images/7.jpg" alt="Розовые орешки с малиной" loading="lazy" style="object-position: center 75%">
-      <img src="images/8.jpg" alt="Жёлтые орешки с лимоном" loading="lazy" style="object-position: center 75%">
-      <img src="images/10.jpg" alt="Открытая коробка орешков и тюльпаны" loading="lazy">
+      <img src="images/5.jpg" alt="Подарочная коробка орешков с бантом" data-en-alt="A gift box of oreshki with a bow" loading="lazy">
+      <img src="images/7.jpg" alt="Розовые орешки с малиной" data-en-alt="Pink oreshki with raspberries" loading="lazy" style="object-position: center 75%">
+      <img src="images/8.jpg" alt="Жёлтые орешки с лимоном" data-en-alt="Yellow oreshki with lemon" loading="lazy" style="object-position: center 75%">
+      <img src="images/10.jpg" alt="Открытая коробка орешков и тюльпаны" data-en-alt="An open box of oreshki and tulips" loading="lazy">
     </div>
   </div>
 </section>
@@ -301,34 +310,34 @@
 <section class="pricing" id="price">
   <div class="wrap">
     <div class="section-head">
-      <h2>Цены и доставка</h2>
-      <p>Простые условия, без скрытых платежей</p>
+      <h2><span data-en="Prices &amp;amp; delivery">Цены и доставка</span></h2>
+      <p><span data-en="Simple terms, no hidden fees">Простые условия, без скрытых платежей</span></p>
     </div>
     <div class="cards">
       <div class="card">
-        <h3>Самовывоз</h3>
-        <p>Заберите заказ сами: 1411 Avenue V, Brooklyn</p>
+        <h3><span data-en="Pickup">Самовывоз</span></h3>
+        <p><span data-en="Pick up your order: 1411 Avenue V, Brooklyn">Заберите заказ сами: 1411 Avenue V, Brooklyn</span></p>
         <div class="amount">$25</div>
-        <p>за упаковку</p>
+        <p><span data-en="per box">за упаковку</span></p>
         <ul>
-          <li>Свежая выпечка под заказ</li>
-          <li>Подарочная коробка</li>
-          <li>Удобное время — договоримся</li>
+          <li><span data-en="Freshly baked to order">Свежая выпечка под заказ</span></li>
+          <li><span data-en="Gift box">Подарочная коробка</span></li>
+          <li><span data-en="A convenient time — we&#x27;ll arrange it">Удобное время — договоримся</span></li>
         </ul>
-        <a class="btn btn-ghost" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener">Заказать</a>
+        <a class="btn btn-ghost" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><span data-en="Order">Заказать</span></a>
       </div>
       <div class="card best">
-        <span class="tag">Бесплатно</span>
-        <h3>Доставка</h3>
-        <p>Принесу прямо к вашей двери</p>
+        <span class="tag"><span data-en="Free">Бесплатно</span></span>
+        <h3><span data-en="Delivery">Доставка</span></h3>
+        <p><span data-en="I&#x27;ll bring it right to your door">Принесу прямо к вашей двери</span></p>
         <div class="amount">$25</div>
-        <p>за упаковку</p>
+        <p><span data-en="per box">за упаковку</span></p>
         <ul>
-          <li>Свежая выпечка под заказ</li>
-          <li>Подарочная коробка</li>
-          <li><b>Бесплатная доставка в радиусе 1 мили</b></li>
+          <li><span data-en="Freshly baked to order">Свежая выпечка под заказ</span></li>
+          <li><span data-en="Gift box">Подарочная коробка</span></li>
+          <li><b><span data-en="Free delivery within 1 mile">Бесплатная доставка в радиусе 1 мили</span></b></li>
         </ul>
-        <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Заказать</a>
+        <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-en="Order">Заказать</span></a>
       </div>
     </div>
   </div>
@@ -337,12 +346,12 @@
 <section>
   <div class="wrap">
     <div class="section-head">
-      <h2>Как заказать</h2>
+      <h2><span data-en="How to order">Как заказать</span></h2>
     </div>
     <div class="steps">
-      <div class="step"><div class="num">1</div><h3>Напишите мне</h3><p>В Telegram: @oreshek_iz_detstva или через <a href="#order">форму заказа</a></p></div>
-      <div class="step"><div class="num">2</div><h3>Обсудим заказ</h3><p>Количество упаковок, дату, самовывоз или доставку</p></div>
-      <div class="step"><div class="num">3</div><h3>Наслаждайтесь</h3><p>Свежие орешки — прямо к вашему чаю</p></div>
+      <div class="step"><div class="num">1</div><h3><span data-en="Message me">Напишите мне</span></h3><p><span data-en="On Telegram: @oreshek_iz_detstva or via the &lt;a href=&quot;#order&quot;&gt;order form&lt;/a&gt;">В Telegram: @oreshek_iz_detstva или через <a href="#order">форму заказа</a></span></p></div>
+      <div class="step"><div class="num">2</div><h3><span data-en="Let&#x27;s discuss">Обсудим заказ</span></h3><p><span data-en="Number of boxes, date, pickup or delivery">Количество упаковок, дату, самовывоз или доставку</span></p></div>
+      <div class="step"><div class="num">3</div><h3><span data-en="Enjoy">Наслаждайтесь</span></h3><p><span data-en="Fresh oreshki, right with your tea">Свежие орешки — прямо к вашему чаю</span></p></div>
     </div>
   </div>
 </section>
@@ -350,71 +359,72 @@
 <section class="order" id="order">
   <div class="wrap">
     <div class="section-head">
-      <h2>Оформить заказ</h2>
-      <p>Заполните форму — я получу заявку на почту и свяжусь с вами</p>
+      <h2><span data-en="Place an order">Оформить заказ</span></h2>
+      <p><span data-en="Fill out the form — I&#x27;ll get your request by email and get back to you">Заполните форму — я получу заявку на почту и свяжусь с вами</span></p>
     </div>
     <form class="order-form" action="https://formsubmit.co/daryasoap@gmail.com" method="POST">
       <input type="hidden" name="_subject" value="Новый заказ орешков с сайта">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="Язык сайта" id="langField" value="Русский">
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 
-      <label>Ваше имя*
+      <label><span data-en="Your name*">Ваше имя*</span>
         <input type="text" name="Имя" required>
       </label>
-      <label>Телефон или Telegram*
-        <input type="tel" name="Телефон" required placeholder="+1 ... или @username">
+      <label><span data-en="Phone or Telegram*">Телефон или Telegram*</span>
+        <input type="tel" name="Телефон" required placeholder="+1 ... или @username" data-en-ph="+1 ... or @username">
       </label>
-      <label>Email
-        <input type="email" name="email" placeholder="для ответа (необязательно)">
+      <label><span data-en="Email">Email</span>
+        <input type="email" name="email" placeholder="для ответа (необязательно)" data-en-ph="for replies (optional)">
       </label>
-      <label>Вкус*
+      <label><span data-en="Flavor*">Вкус*</span>
         <select name="Вкус" required>
-          <option>Классические со сгущёнкой</option>
-          <option>Малиновые (новинка)</option>
-          <option>Ассорти — напишу в комментарии</option>
+          <option value="Классические со сгущёнкой" data-en="Classic with dulce de leche">Классические со сгущёнкой</option>
+          <option value="Малиновые (новинка)" data-en="Raspberry (new)">Малиновые (новинка)</option>
+          <option value="Ассорти — напишу в комментарии" data-en="Assorted — I&#x27;ll specify in the comment">Ассорти — напишу в комментарии</option>
         </select>
       </label>
-      <label>Количество упаковок*
+      <label><span data-en="Number of boxes*">Количество упаковок*</span>
         <input type="number" name="Количество упаковок" min="1" value="1" required id="qty">
       </label>
       <fieldset>
-        <legend>Получение*</legend>
-        <label class="radio"><input type="radio" name="Получение" value="Самовывоз" checked> Самовывоз (1411 Avenue V)</label>
-        <label class="radio"><input type="radio" name="Получение" value="Доставка" id="deliv"> Доставка (бесплатно в радиусе 1 мили)</label>
+        <legend><span data-en="Pickup or delivery*">Получение*</span></legend>
+        <label class="radio"><input type="radio" name="Получение" value="Самовывоз" checked> <span data-en="Pickup (1411 Avenue V)">Самовывоз (1411 Avenue V)</span></label>
+        <label class="radio"><input type="radio" name="Получение" value="Доставка" id="deliv"> <span data-en="Delivery (free within 1 mile)">Доставка (бесплатно в радиусе 1 мили)</span></label>
       </fieldset>
-      <label class="full" id="addrWrap" hidden>Адрес доставки*
+      <label class="full" id="addrWrap" hidden><span data-en="Delivery address*">Адрес доставки*</span>
         <input type="text" name="Адрес доставки" id="addr">
       </label>
-      <label>Желаемая дата
+      <label><span data-en="Preferred date">Желаемая дата</span>
         <input type="date" name="Дата">
       </label>
-      <div class="total">Итого: <b id="total">$25</b></div>
-      <label class="full">Комментарий
-        <textarea name="Комментарий" rows="3" placeholder="Пожелания, время, повод..."></textarea>
+      <div class="total"><span data-en="Total:">Итого:</span> <b id="total">$25</b></div>
+      <label class="full"><span data-en="Comment">Комментарий</span>
+        <textarea name="Комментарий" rows="3" placeholder="Пожелания, время, повод..." data-en-ph="Wishes, time, occasion..."></textarea>
       </label>
-      <button class="btn btn-send full" type="submit">Отправить заказ</button>
+      <button class="btn btn-send full" type="submit"><span data-en="Send order">Отправить заказ</span></button>
     </form>
   </div>
 </section>
 
 <section class="cta">
   <div class="wrap">
-    <h2>Хотите орешков?</h2>
-    <p>Напишите мне в Telegram — отвечу и всё приготовлю.</p>
-    <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Написать в Telegram</a>
+    <h2><span data-en="Craving oreshki?">Хотите орешков?</span></h2>
+    <p><span data-en="Message me on Telegram — I&#x27;ll reply and bake everything for you.">Напишите мне в Telegram — отвечу и всё приготовлю.</span></p>
+    <a class="btn btn-wa" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-en="Message on Telegram">Написать в Telegram</span></a>
     <a class="phone" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener">@oreshek_iz_detstva</a>
     <div class="address" id="address">
-      <span>📍 Адрес</span>
+      <span><span data-en="📍 Address">📍 Адрес</span></span>
       <a href="https://maps.google.com/?q=1411+Avenue+V,+Brooklyn,+NY+11229" target="_blank" rel="noopener">1411 Avenue V, Brooklyn, NY 11229</a>
-      <small>Бесплатная доставка в радиусе 1 мили</small>
+      <small><span data-en="Free delivery within 1 mile">Бесплатная доставка в радиусе 1 мили</span></small>
     </div>
   </div>
 </section>
 
-<footer>© <span id="y"></span> Орешки от Дарьи · 1411 Avenue V, Brooklyn, NY 11229</footer>
+<footer>© <span id="y"></span> <span data-en="Oreshki by Darya">Орешки от Дарьи</span> · 1411 Avenue V, Brooklyn, NY 11229</footer>
 
-<a class="wa-float" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg><use href="#wa"/></svg></a>
+<a class="wa-float" href="https://t.me/oreshek_iz_detstva" target="_blank" rel="noopener" aria-label="Написать в Telegram" data-en-aria="Message on Telegram"><svg><use href="#wa"/></svg></a>
 
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 <script>
@@ -425,6 +435,33 @@
     const d = document.getElementById('deliv').checked;
     addrWrap.hidden = !d; addr.required = d;
   }));
+</script>
+<script>
+  const TITLES = { ru: document.title, en: 'Oreshki with dulce de leche by Darya' };
+  function setLang(lang) {
+    const en = lang === 'en';
+    document.documentElement.lang = lang;
+    document.title = TITLES[lang];
+    document.querySelectorAll('[data-en]').forEach(el => {
+      if (el.dataset.ru === undefined) el.dataset.ru = el.innerHTML;
+      el.innerHTML = en ? el.dataset.en : el.dataset.ru;
+    });
+    [['enAlt', 'alt'], ['enPh', 'placeholder'], ['enAria', 'aria-label']].forEach(([key, attr]) => {
+      document.querySelectorAll(`[data-${key.replace(/[A-Z]/g, c => '-' + c.toLowerCase())}]`).forEach(el => {
+        if (el.dataset[key + 'Ru'] === undefined) el.dataset[key + 'Ru'] = el.getAttribute(attr);
+        el.setAttribute(attr, en ? el.dataset[key] : el.dataset[key + 'Ru']);
+      });
+    });
+    document.getElementById('langField').value = en ? 'English' : 'Русский';
+    document.getElementById('langToggle').textContent = en ? 'RU' : 'EN';
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+  const urlLang = new URLSearchParams(location.search).get('lang');
+  let saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
+  const start = urlLang === 'en' || urlLang === 'ru' ? urlLang : (saved || 'ru');
+  if (start === 'en') setLang('en');
+  document.getElementById('langToggle').addEventListener('click', () =>
+    setLang(document.documentElement.lang === 'en' ? 'ru' : 'en'));
 </script>
 </body>
 </html>
